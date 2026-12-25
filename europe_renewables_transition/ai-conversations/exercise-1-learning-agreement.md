@@ -10,7 +10,7 @@ This record documents the AI assistance used to prepare my personal statement fo
 ChatGPT (GPT-6)
 
 ## Conversation record
-Full conversation: (https://chatgpt.com/share/6b2eed6e-7c0c-83eb-a6c4-0791ea9ff56c)c
+Full conversation: (https://chatgpt.com/share/6b2eed06-3ff8-83eb-8c6d-c506472c952e)
 
 ## Key decisions
 - Reviewed the course Learning Agreement and its fixed rules.
