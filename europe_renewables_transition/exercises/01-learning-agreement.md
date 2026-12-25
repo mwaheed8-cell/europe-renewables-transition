@@ -47,4 +47,4 @@ I understand that AI assistance does not replace my responsibility for the proje
 - **Version of the Learning Agreement read:** Data Visualization 2026/27, version dated 19 December 2026.
 - **Repository:** https://github.com/mwaheed8-cell/europe-renewables-transition
 
-**Student confirmation:** To be completed by the student after reviewing the statement.
+**Student confirmation:** I have reviewed this statement and confirm that it accurately describes my intended use of AI.
