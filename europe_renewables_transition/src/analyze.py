@@ -10,10 +10,10 @@ df["relative_change_pct"] = (
 ).where(df["renewable_share_2000_pct"] > 0).round(1)
 
 df.sort_values("renewable_share_2021_pct", ascending=False).to_csv(
-    ROOT / "transformations" / "eu27_ranked_2021.csv", index=False
+    ROOT / "transformation" / "eu27_ranked_2021.csv", index=False
 )
 df.sort_values("change_percentage_points", ascending=False).to_csv(
-    ROOT / "transformations" / "eu27_change_ranked.csv", index=False
+    ROOT / "transformation" / "eu27_change_ranked.csv", index=False
 )
 
 ranked = df.sort_values("renewable_share_2021_pct")
